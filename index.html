@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторна робота №2 — Варіант 7</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        h1 {
+            color: #226d99;
+            margin-bottom: 5px;
+        }
+        #fixed-btn {
+            position: fixed;
+            bottom: 15px;
+            right: 15px;
+            background-color: #226d99;
+            color: white;
+            padding: 8px 14px;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+    <header id="main-header">
+        <h1>Лабораторна робота №2. Каскадні таблиці стилів</h1>
+        <p>
+            Виконав: ст. гр. <b>КІУКІу-25-1</b>
+            <span style="color: #226d99; font-weight: bold;">Лучанінов А. О.</span>
+        </p>
+    </header>
+
+    <nav>
+        <ul class="menu">
+            <li><a href="#sec-float">Float</a></li>
+            <li><a href="#sec-pos">Position</a></li>
+            <li><a href="#sec-img">Зображення (@media)</a></li>
+            <li><a href="#sec-table">Таблиця</a></li>
+        </ul>
+    </nav>
+
+    <main>
+        <section id="sec-float" class="box">
+            <h2>1. Використання властивості float</h2>
+            <img src="photos/image.jpg" alt="Маленьке зображення" class="float-img">
+            <p>
+                Цей текст обтікає зображення зліва завдяки властивості <b>float: left</b>, заданій для картинки.
+                Пункти меню навігації вище також вирівняні в один рядок за допомогою <b>float: left</b>,
+                а потік очищено властивістю <b>clear: both</b>.
+            </p>
+        </section>
+
+        <section id="sec-pos" class="box">
+            <h2>2. Позиціонування елементів (position)</h2>
+            <article id="rel-box">
+                Цей блок зміщено відносно його звичайного положення за допомогою
+                <b>position: relative</b> (top: 5px; left: 20px;).
+                А кнопка «Вгору» у правому нижньому куті вікна закріплена через <b>position: fixed</b>.
+            </article>
+        </section>
+
+        <section id="sec-img" class="box">
+            <h2>3. Адаптивне зображення (директива @media)</h2>
+            <p>
+                При ширині вікна понад 1200px ширина зображення становить 800px,
+                при <b>max-width: 1200px</b> — 600px, а при <b>max-width: 800px</b> — 400px.
+            </p>
+            <img src="photos/image.jpg" alt="Адаптивне зображення" class="adaptive-img">
+        </section>
+
+        <section id="sec-table" class="box">
+            <h2>4. Таблиця успішності за 2017–2019 роки</h2>
+            <table class="my-table">
+                <thead>
+                    <tr>
+                        <th></th>
+                        <th>2017</th>
+                        <th>2018</th>
+                        <th>2019</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>ИТех</td>
+                        <td>93</td>
+                        <td>97</td>
+                        <td>98</td>
+                    </tr>
+                    <tr>
+                        <td>КСх</td>
+                        <td>91</td>
+                        <td>98</td>
+                        <td>97</td>
+                    </tr>
+                    <tr>
+                        <td>СПО</td>
+                        <td>96</td>
+                        <td>94</td>
+                        <td>97</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+    </main>
+
+    <footer>
+        <p>Харків — 2026</p>
+    </footer>
+
+    <a id="fixed-btn" href="#main-header">Вгору</a>
+
+</body>
+</html>
